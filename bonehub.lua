@@ -1,4 +1,4 @@
-=do
+do
     local env = type(getgenv) == "function" and getgenv() or _G
     if env.BoneHubLoading then return end
     env.BoneHubLoading = true

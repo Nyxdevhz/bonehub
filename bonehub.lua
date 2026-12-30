@@ -24,6 +24,8 @@ local a=game:GetService("Players")local b=game:GetService("ReplicatedStorage")lo
   Laranja=P({16,17,19},{10,11,13},{46,47,52},{70,72,78},{62,64,70},{236,236,238},{196,198,204},{255,140,26}),
   Roxo=P({38,20,72},{22,10,48},{70,48,112},{100,76,148},{86,62,132},{242,238,255},{208,196,236},{168,120,255}),
   Branco=P({255,255,255},{238,240,244},{250,251,253},{185,192,204},{214,219,228},{20,24,31},{70,78,90},{15,91,196}),
+  Sakura=P({92,34,60},{70,22,44},{136,62,94},{178,100,136},{158,80,115},{255,240,246},{242,200,218},{255,128,180}),
+  Vermelho=P({52,8,12},{34,4,7},{96,22,28},{134,42,50},{116,32,39},{255,238,238},{232,190,192},{235,50,60}),
   Preto=P({0,0,0},{4,4,4},{26,26,26},{58,58,58},{42,42,42},{232,232,232},{160,160,160},{120,122,130})}
  local BG,SIDE,CARD,LINE,HOVER,TXT,SUB,ACC=table.unpack(themes.Laranja)
  local KNOB=rgb(254,254,253)
@@ -276,7 +278,7 @@ killSection:AddButton({Title="Kill Script / Fechar tudo",Description="Para os lo
  y.BoneHubRunning=nil
 end})
 local cfgSection=l.Settings:AddSection("Configuracao salva")
-cfgSection:AddDropdown("Theme",{Title="Cor da interface",Values={"Laranja","Roxo","Branco","Preto"},Default=1,Multi=false,Callback=function(F)j:SetTheme(F)end})
+cfgSection:AddDropdown("Theme",{Title="Cor da interface",Values={"Laranja","Roxo","Branco","Preto","Sakura","Vermelho"},Default=1,Multi=false,Callback=function(F)j:SetTheme(F)end})
 cfgSection:AddParagraph({Title="Auto save / auto load",Content="Suas opcoes sao salvas sozinhas e carregadas ao executar."})if not _ then warn("[Nyxdevhz] Settings:",cG)end end)ci()
 task.spawn(function()
  if type(writefile)~="function"or type(readfile)~="function"or type(isfile)~="function"then P("Config","Seu executor nao permite salvar arquivos")return end
